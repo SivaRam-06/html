@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register</title>
+
+</head>
+<body>
+        <h1>User Registration</h1>
+        <form action="login.html">
+            <div>
+                <h2>Personal Information</h2>
+                <label>Full Name</label><br>
+                <input type="text" name="fullname" placeholder="Enter your full name" required><br>
+                <label>Username</label><br>
+                <input type="text" name="username" placeholder="Enter username" required><br>
+                <label>Password</label><br>
+                <input type="password" name="password" placeholder="Enter password" required><br>
+                <label>Email</label><br>
+                <input type="email" name="email" placeholder="Enter email" required><br>
+                <label>Phone</label><br>
+                <input type="tel" name="phone" placeholder="Enter phone number" required><br>
+                <label>Age</label><br>
+                <input type="number" name="age" required><br>
+                <label>Date of Birth</label><br>
+                <input type="date" name="dob" required>
+            </div>
+            <div>
+                <h2>Gender</h2>
+                <input type="radio" id="gmale" name="gender" value="male">
+                <label for="gmale">Male</label>
+                <input type="radio" id="gfemale" name="gender" value="female">
+                <label for="gfemale">Female</label>
+            </div>
+            <div>
+                <h2>Hobbies</h2>
+                <input type="checkbox" id="checkbox" name="hobby" value="reading">
+                <label for="checkbox">Reading</label>
+                <input type="checkbox" id="sports" name="hobby" value="sports">
+                <label for="sports">Sports</label>
+                <input type="checkbox" id="music" name="hobby" value="music">
+                <label for="music">Music</label>
+                <input type="checkbox" id="gaming" name="hobby" value="gaming">
+                <label for="gaming">Gaming</label>
+            </div>
+            <div>
+                <h2>Address</h2>
+                <textarea name="address" placeholder="Enter your address"></textarea>
+            </div>
+            <div>
+                <h2>Country</h2>
+                <select name="country">
+                    <option>Select Country</option>
+                    <option>India</option>
+                    <option>USA</option>
+                    <option>UK</option>
+                    <option>Australia</option>
+                    <option>Canada</option>
+                </select>
+            </div>
+            <div>
+                <h2>Upload Profile Picture</h2>
+                <input type="file" name="profile">
+            </div>
+            <div>
+                <h2>Submit Form</h2>
+                <input type="submit" value="Register">
+                <input type="reset" value="Clear">
+            </div>
+        </form>
+</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Meta information about the webpage -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title displayed on browser tab -->
+    <title>Table Tag</title>
+</head>
+
+<body>
+
+    <!-- ===================================================== -->
+    <!-- TABLE TAG -->
+    <!-- ===================================================== -->
+
+    <!--
+<table> TAG
+
+The <table> tag is used to create tables in HTML.
+
+Tables are used to display data in rows and columns.
+
+Basic structure of a table:
+
+<table>
+    <tr>
+        <th>Heading</th>
+    </tr>
+    <tr>
+        <td>Data</td>
+    </tr>
+</table>
+-->
+
+    <h1 align="center">HTML Table Tag Examples</h1>
+
+    <!-- ===================================================== -->
+    <!-- BASIC TABLE -->
+    <!-- ===================================================== -->
+
+    <h2>Basic Table</h2>
+
+    <!--
+Attributes used:
+border -> Adds border to the table
+-->
+
+    <table border="1">
+
+        <!--
+<tr> : Table Row
+Each row of the table is created using <tr>
+-->
+
+        <tr>
+
+            <!--
+<th> : Table Heading
+Used for column headings (bold and centered by default)
+-->
+
+            <th>Name</th>
+            <th>Age</th>
+            <th>City</th>
+
+        </tr>
+
+        <tr>
+
+            <!--
+<td> : Table Data
+Used to insert data inside the table
+-->
+
+            <td>Siva</td>
+            <td>30</td>
+            <td>Chebrolu</td>
+
+        </tr>
+
+        <tr>
+            <td>Rama</td>
+            <td>25</td>
+            <td>Ponnur</td>
+        </tr>
+
+        <tr>
+            <td>Krishna</td>
+            <td>28</td>
+            <td>Guntur</td>
+        </tr>
+
+    </table>
+
+    <br><br>
+
+    <!-- ===================================================== -->
+    <!-- TABLE WITH CAPTION -->
+    <!-- ===================================================== -->
+
+    <h2>Table with Caption</h2>
+
+    <!--
+<caption> : Gives title to the table
+-->
+
+    <table border="1">
+
+        <caption>Student Details</caption>
+
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>City</th>
+        </tr>
+
+        <tr>
+            <td>Siva</td>
+            <td>21</td>
+            <td>Guntur</td>
+        </tr>
+
+        <tr>
+            <td>Rama</td>
+            <td>22</td>
+            <td>Vijayawada</td>
+        </tr>
+
+    </table>
+
+    <br><br>
+
+    <!-- ===================================================== -->
+    <!-- TABLE WITH WIDTH AND ALIGN -->
+    <!-- ===================================================== -->
+
+    <h2>Table Width and Alignment</h2>
+
+    <!--
+width -> controls table width
+align -> aligns the table
+-->
+
+    <table border="1" width="50%" align="center">
+
+        <tr>
+            <th>Course</th>
+            <th>Duration</th>
+        </tr>
+
+        <tr>
+            <td>HTML</td>
+            <td>1 Month</td>
+        </tr>
+
+        <tr>
+            <td>Python</td>
+            <td>3 Months</td>
+        </tr>
+
+    </table>
+
+    <br><br>
+
+    <!-- ===================================================== -->
+    <!-- COLSPAN ATTRIBUTE -->
+    <!-- ===================================================== -->
+
+    <h2>Colspan Example</h2>
+
+    <!--
+colspan -> merges columns
+-->
+
+    <table border="1">
+
+        <tr>
+            <th>Name</th>
+            <th colspan="2">Contact Details</th>
+        </tr>
+
+        <tr>
+            <td>Siva</td>
+            <td>Phone</td>
+            <td>Email</td>
+        </tr>
+
+    </table>
+
+    <br><br>
+
+    <!-- ===================================================== -->
+    <!-- ROWSPAN ATTRIBUTE -->
+    <!-- ===================================================== -->
+
+    <h2>Rowspan Example</h2>
+
+    <!--
+rowspan -> merges rows
+-->
+
+    <table border="1">
+
+        <tr>
+            <th>Name</th>
+            <th>Subject</th>
+        </tr>
+
+        <tr>
+            <td rowspan="2">Siva</td>
+            <td>Maths</td>
+        </tr>
+
+        <tr>
+            <td>Science</td>
+        </tr>
+
+    </table>
+<!-- 
+IMPORTANT TABLE TAGS
+
+<table>   -> Creates table
+<tr>      -> Table row
+<th>      -> Table heading
+<td>      -> Table data
+<caption> -> Title of the table
+
+IMPORTANT ATTRIBUTES
+
+border   -> adds border
+width    -> controls width
+align    -> aligns table
+rowspan  -> merge rows
+colspan  -> merge columns -->
+
+
+</body>
+
+</html>

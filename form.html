@@ -1,0 +1,225 @@
+<!-- Forms in html
+by using the particular form we are going to send the data to the backend using action attribute and method
+Insert the form we are going to add different types of elements:
+Input:
+    which carries type attribute - text,number,email,password,radio,checkbox,file,date,submit,reset,button.
+    place holder - which provides basic information that a input field carries
+    name - which provides a unique identity that we are going to use in backend(python,flask)
+    required - which makes it as manditary
+Select:
+    which helps to create a drop down -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HTML Forms</title>
+
+</head>
+
+<body>
+
+    <h1 align="center">HTML Forms</h1>
+
+    <!--
+HTML FORMS
+
+Forms are used to collect data from the user and send it to the backend.
+
+The data is sent to the backend using:
+1. action attribute
+2. method attribute
+
+action → specifies where the data should be sent
+method → specifies how the data should be sent (GET or POST)
+-->
+
+    <h2>Basic Form Structure</h2>
+
+    <form action="/submit" method="post">
+
+        <!--
+INPUT TAG
+
+<input> is used to take input from the user.
+
+Important attributes:
+
+type → defines input type
+name → unique name used in backend
+placeholder → hint text inside input
+required → makes field mandatory
+value → default value
+-->
+
+        <h3>Text Input</h3>
+
+        <label>Full Name:</label><br>
+
+        <input type="text" name="name" placeholder="Enter your name" required>
+
+        <br><br>
+
+        <h3>Email Input</h3>
+
+        <label>Email:</label><br>
+
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <br><br>
+
+        <h3>Password Input</h3>
+
+        <label>Password:</label><br>
+
+        <input type="password" name="password" placeholder="Enter your password" required>
+
+        <br><br>
+
+        <h3>Number Input</h3>
+
+        <label>Age:</label><br>
+
+        <input type="number" name="age" placeholder="Enter your age">
+
+        <br><br>
+
+        <h3>Date Input</h3>
+
+        <label>Date of Birth:</label><br>
+
+        <input type="date" name="dob">
+
+        <br><br>
+
+        <!--
+RADIO BUTTON
+
+Radio buttons allow selecting only one option.
+All radio buttons must have the same name attribute.
+-->
+
+        <h3>Radio Buttons</h3>
+
+        <label>Gender:</label><br>
+
+        <input type="radio" name="gender" value="male"> Male
+
+        <input type="radio" name="gender" value="female"> Female
+
+        <br><br>
+
+        <!--
+CHECKBOX
+
+Checkbox allows selecting multiple options.
+-->
+
+        <h3>Checkbox</h3>
+
+        <label>Hobbies:</label><br>
+
+        <input type="checkbox" name="hobby" value="cricket"> Cricket
+
+        <input type="checkbox" name="hobby" value="music"> Music
+
+        <input type="checkbox" name="hobby" value="reading"> Reading
+
+        <br><br>
+
+        <!--
+FILE INPUT
+
+Allows the user to upload files.
+-->
+
+        <h3>File Upload</h3>
+
+        <input type="file" name="file">
+
+        <br><br>
+
+        <!--
+SELECT TAG
+
+<select> creates a dropdown list.
+<option> defines each item inside the dropdown.
+-->
+
+        <h3>Select Dropdown</h3>
+
+        <label>Country:</label><br>
+
+        <select name="country">
+
+            <option value="india">India</option>
+
+            <option value="usa">USA</option>
+
+            <option value="uk">UK</option>
+
+            <option value="australia">Australia</option>
+
+        </select>
+
+        <br><br>
+
+        <!--
+TEXTAREA
+
+<textarea> is used for large text input.
+Example: feedback or comments.
+-->
+
+        <h3>Textarea</h3>
+
+        <label>Message:</label><br>
+
+        <textarea name="message" rows="4" cols="30" placeholder="Enter your message"></textarea>
+
+        <br><br>
+
+        <!--
+BUTTON TYPES
+
+submit → sends form data to backend
+reset → clears form data
+button → custom button
+-->
+
+        <h3>Buttons</h3>
+
+        <input type="submit" value="Submit Form">
+
+        <input type="reset" value="Reset Form">
+
+        <button type="button">Normal Button</button>
+
+    </form>
+
+    <hr>
+
+    <h2>Summary of Important Tags</h2>
+
+    <!--
+<form> → creates form
+
+<input> → user input
+
+<label> → label for input
+
+<select> → dropdown
+
+<option> → dropdown item
+
+<textarea> → multi-line text input
+
+<button> → clickable button
+-->
+
+</body>
+
+</html>

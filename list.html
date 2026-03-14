@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- ============================================ -->
+    <!-- BASIC PAGE INFORMATION -->
+    <!-- ============================================ -->
+
+    <!-- Character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Makes webpage responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title shown in browser tab -->
+    <title>HTML Lists</title>
+
+</head>
+
+<body>
+
+<!-- ============================================================= -->
+<!-- HTML LISTS -->
+<!-- ============================================================= -->
+
+<!--
+LISTS IN HTML
+
+Lists are used to display a group of related items in an organized way.
+
+Example:
+Shopping list
+Steps to cook food
+Programming languages
+Subjects in school
+
+There are 3 types of lists in HTML:
+
+1. Ordered List
+2. Unordered List
+3. Description List
+-->
+
+<h1 align="center">HTML LISTS</h1>
+
+<!-- ============================================================= -->
+<!-- 1. ORDERED LIST -->
+<!-- ============================================================= -->
+
+<h2>1. Ordered List</h2>
+
+<!--
+Ordered List means the items appear in a specific order.
+
+Example:
+Steps to solve a problem
+Steps in a recipe
+Ranking list
+
+Tag used: <ol>
+
+Items inside the list are written using <li>
+-->
+
+<h3>Example: Daily Routine</h3>
+
+<ol>
+<li>Wake up</li>
+<li>Brush teeth</li>
+<li>Have breakfast</li>
+<li>Go to college</li>
+</ol>
+
+<!--
+Explanation:
+
+<ol>  → Creates an ordered list
+<li>  → Represents each item in the list
+
+The browser automatically numbers the items.
+-->
+
+<br>
+
+<!-- ============================================================= -->
+<!-- ORDERED LIST TYPES -->
+<!-- ============================================================= -->
+
+<h3>Different Numbering Styles</h3>
+
+<!-- Default numbering -->
+
+<p><b>Numbers:</b></p>
+
+<ol type="1">
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+</ol>
+
+<!-- Capital letters -->
+
+<p><b>Capital Letters:</b></p>
+
+<ol type="A">
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+</ol>
+
+<!-- Small letters -->
+
+<p><b>Small Letters:</b></p>
+
+<ol type="a">
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+</ol>
+
+<!-- Roman numbers -->
+
+<p><b>Roman Numbers:</b></p>
+
+<ol type="I">
+<li>Chapter One</li>
+<li>Chapter Two</li>
+<li>Chapter Three</li>
+</ol>
+
+<!--
+Ordered List Attributes
+
+type="1"  → numbers
+type="A"  → capital letters
+type="a"  → small letters
+type="I"  → roman numbers
+type="i"  → small roman numbers
+-->
+
+<br><br>
+
+<!-- ============================================================= -->
+<!-- 2. UNORDERED LIST -->
+<!-- ============================================================= -->
+
+<h2>2. Unordered List</h2>
+
+<!--
+Unordered List displays items with bullet points.
+
+Tag used: <ul>
+
+List items are written using <li>
+-->
+
+<h3>Example: Fruits</h3>
+
+<ul>
+<li>Apple</li>
+<li>Mango</li>
+<li>Banana</li>
+<li>Orange</li>
+</ul>
+
+<!--
+Explanation:
+
+<ul> → Creates bullet list
+<li> → Each item
+-->
+
+<br>
+
+<!-- ============================================================= -->
+<!-- BULLET STYLES -->
+<!-- ============================================================= -->
+
+<h3>Different Bullet Styles</h3>
+
+<p><b>Disc (Default)</b></p>
+
+<ul type="disc">
+<li>Cricket</li>
+<li>Football</li>
+<li>Hockey</li>
+</ul>
+
+<p><b>Circle</b></p>
+
+<ul type="circle">
+<li>Python</li>
+<li>Java</li>
+<li>C++</li>
+</ul>
+
+<p><b>Square</b></p>
+
+<ul type="square">
+<li>Tea</li>
+<li>Coffee</li>
+<li>Milk</li>
+</ul>
+
+<!--
+Unordered List Attribute
+
+type="disc"   → filled circle
+type="circle" → hollow circle
+type="square" → square bullet
+-->
+
+<br><br>
+
+<!-- ============================================================= -->
+<!-- 3. DESCRIPTION LIST -->
+<!-- ============================================================= -->
+
+<h2>3. Description List</h2>
+
+<!--
+Description List is used to show terms with explanations.
+
+Example:
+Dictionary
+Technical definitions
+
+Tags used:
+
+<dl> → Description List
+<dt> → Description Term
+<dd> → Description Definition
+-->
+
+<h3>Example: Web Technologies</h3>
+
+<dl>
+
+    <dt>HTML</dt>
+    <dd>HyperText Markup Language used to create the structure of webpages.</dd>
+    
+    <dt>CSS</dt>
+    <dd>Cascading Style Sheets used to design and style webpages.</dd>
+    
+    <dt>JavaScript</dt>
+    <dd>A programming language used to add interactivity to websites.</dd>
+
+</dl>
+
+<br><br>
+
+<!-- ============================================================= -->
+<!-- NESTED LIST -->
+<!-- ============================================================= -->
+
+<h2>Nested List</h2>
+
+<!--
+Nested list means a list inside another list.
+-->
+
+<h3>Example: Programming Fields</h3>
+
+<ul>
+
+<li>Frontend
+    <ol>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ol>
+</li>
+
+<li>Backend
+    <ol>
+        <li>Python</li>
+        <li>Java</li>
+        <li>Node.js</li>
+    </ol>
+</li>
+
+</ul>
+
+<!--
+Explanation:
+
+<ul> → Main list
+<ol> → Sub list
+-->
+</body>
+</html>

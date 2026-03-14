@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+      <!-- Meta information about the webpage -->
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <!-- Title displayed on browser tab -->
+      <title>Image Tag</title>
+</head>
+
+<body>
+
+      <!-- ===================================================== -->
+      <!-- IMAGE TAG -->
+      <!-- ===================================================== -->
+
+      <!--
+<img> TAG
+
+The <img> tag is used to display images on a webpage.
+
+It is a SELF-CLOSING TAG (it does not need a closing tag).
+
+Syntax:
+
+<img src="image_path" alt="description">
+
+Important attributes:
+1. src   -> specifies the path of the image
+2. alt   -> alternative text if image cannot load
+3. width -> controls image width
+4. height-> controls image height
+5. align -> controls alignment (left, right)
+-->
+
+      <h1 align="center">Image Tag Examples</h1>
+
+      <!-- ===================================================== -->
+      <!-- IMAGE FROM WEB -->
+      <!-- ===================================================== -->
+
+      <h2>Image From Internet (Web URL)</h2>
+
+      <!--
+src contains a URL from the internet
+-->
+
+      <img src="https://tse4.mm.bing.net/th/id/OIP.R5sHK5qN0Ebe-Ktj_0qC5gHaKS?pid=Api&P=0&h=180"
+            alt="Anime image from internet">
+
+      <br><br>
+
+      <!-- Image with width attribute -->
+
+      <img src="https://tse3.mm.bing.net/th/id/OIP.JFwamYvDEzwOPVpTeikmjgHaKD?pid=Api&P=0&h=180" width="200"
+            alt="Shin Chan Image">
+
+      <br><br>
+
+      <!-- Center aligned image -->
+
+      <center>
+            <img src="https://tse1.mm.bing.net/th/id/OIP.f66h5bV4aYRLTUXc3zabigHaEK?pid=Api&P=0&h=180"
+                  alt="Ben 10 Image">
+      </center>
+
+      <br><br>
+
+      <!-- ===================================================== -->
+      <!-- IMAGE ALIGNMENT -->
+      <!-- ===================================================== -->
+
+      <h2>Image Alignment</h2>
+
+      <!-- align="right" moves image to right side -->
+
+      <img src="https://tse3.mm.bing.net/th/id/OIP.JFwamYvDEzwOPVpTeikmjgHaKD?pid=Api&P=0&h=180" align="right"
+            width="150" alt="Right aligned image">
+
+      <p>
+            This paragraph shows how an image aligned to the right behaves with text.
+      </p>
+
+      <br><br><br>
+
+      <!-- ===================================================== -->
+      <!-- IMAGE SIZE ATTRIBUTES -->
+      <!-- ===================================================== -->
+
+      <h2>Image Size Attributes</h2>
+
+      <!-- width and height control image size -->
+
+      <img src="https://tse4.mm.bing.net/th/id/OIP.R5sHK5qN0Ebe-Ktj_0qC5gHaKS?pid=Api&P=0&h=180" width="150"
+            height="200" alt="Resized image">
+
+      <br><br>
+
+      <!-- ===================================================== -->
+      <!-- IMAGE FROM LOCAL SYSTEM -->
+      <!-- ===================================================== -->
+
+      <h2>Image From Local System</h2>
+
+      <!--
+To display images from your computer:
+
+1. Place the image inside the project folder
+2. Use the file name in src
+
+Example folder structure:
+
+project/
+      index.html
+      image.jpg
+-->
+
+      <!-- Example -->
+
+      <img src="./Ganesha Desktop Wallpaper.jpg" width="200" alt="Local Image Example">
+
+      <!--
+If the image is inside a folder:
+
+project/
+      index.html
+      images/
+            pic.jpg
+
+Use:
+
+<img src="images/pic.jpg">
+-->
+
+      <img src="./nature.png" width="200" alt="Image inside folder example">
+
+      <br><br>
+
+      <!-- ===================================================== -->
+      <!-- ALT ATTRIBUTE -->
+      <!-- ===================================================== -->
+
+      <h2>Alt Attribute Example</h2>
+
+      <!--
+alt attribute displays text if image fails to load
+-->
+
+      <img src="./Ganesha Desktop Wallpaper.jpg" alt="Image not found example">
+</body>
+
+</html>

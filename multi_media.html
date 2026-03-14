@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<!-- ========================================== -->
+<!-- BASIC PAGE INFORMATION -->
+<!-- ========================================== -->
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Video and Audio Tag</title>
+
+</head>
+
+<body>
+
+<!-- ========================================== -->
+<!-- INTRODUCTION -->
+<!-- ========================================== -->
+
+<!--
+HTML provides special tags to play media files.
+
+Two important media tags are:
+
+1. <video>  → used to play video files
+2. <audio>  → used to play audio files
+
+These tags allow users to play multimedia directly
+inside a webpage without using external plugins.
+-->
+
+<h1 align="center">HTML Video and Audio Tags</h1>
+
+<hr>
+
+<!-- ========================================== -->
+<!-- VIDEO TAG -->
+<!-- ========================================== -->
+
+<h2>1. Video Tag</h2>
+
+<!--
+<video> tag is used to display video files.
+
+Basic Syntax:
+
+<video src="video.mp4"></video>
+
+However, usually we add attributes like controls,
+width, height etc.
+-->
+
+<p><b>Example of Video Player</b></p>
+
+<video src="sample-video.mp4" controls width="400">
+
+<!--
+If the browser cannot play the video,
+this text will be displayed.
+-->
+
+Your browser does not support video.
+
+</video>
+
+<br><br>
+
+<!-- ========================================== -->
+<!-- VIDEO ATTRIBUTES -->
+<!-- ========================================== -->
+
+<h2>Important Video Attributes</h2>
+
+<!--
+controls → shows play, pause, volume buttons
+autoplay → video starts automatically
+loop → video repeats again and again
+muted → video starts with muted sound
+width → controls video width
+height → controls video height
+poster → shows image before video plays
+-->
+
+<video width="400" controls autoplay muted loop poster="https://via.placeholder.com/400x200">
+
+<source src="sample-video.mp4" type="video/mp4">
+
+Your browser does not support the video tag.
+
+</video>
+
+<br><br>
+
+<!-- ========================================== -->
+<!-- VIDEO WITH MULTIPLE SOURCES -->
+<!-- ========================================== -->
+
+<h2>Video with Multiple Sources</h2>
+
+<!--
+<source> tag allows multiple video formats.
+The browser chooses the supported format.
+-->
+
+<video width="400" controls>
+
+<source src="video.mp4" type="video/mp4">
+
+<source src="video.webm" type="video/webm">
+
+Your browser does not support video playback.
+
+</video>
+
+<br><br>
+
+<!-- ========================================== -->
+<!-- VIDEO USING BUTTON -->
+<!-- ========================================== -->
+
+<h2>Video with Button Control</h2>
+
+<!--
+Here we use button with JavaScript
+to play the video.
+-->
+
+<video id="myVideo" width="400">
+
+<source src="sample-video.mp4" type="video/mp4">
+
+</video>
+
+<br><br>
+
+<button onclick="document.getElementById('myVideo').play()">
+Play Video
+</button>
+
+<button onclick="document.getElementById('myVideo').pause()">
+Pause Video
+</button>
+
+<hr>
+
+<!-- ========================================== -->
+<!-- AUDIO TAG -->
+<!-- ========================================== -->
+
+<h2>2. Audio Tag</h2>
+
+<!--
+<audio> tag is used to play sound files.
+
+Basic Syntax:
+
+<audio src="music.mp3"></audio>
+-->
+
+<p><b>Example of Audio Player</b></p>
+
+<audio src="sample-audio.mp3" controls>
+
+Your browser does not support audio.
+
+</audio>
+
+<br><br>
+
+<!-- ========================================== -->
+<!-- AUDIO ATTRIBUTES -->
+<!-- ========================================== -->
+
+<h2>Important Audio Attributes</h2>
+
+<!--
+controls → displays play/pause controls
+autoplay → audio starts automatically
+loop → audio repeats continuously
+muted → audio starts muted
+preload → loads audio before playing
+-->
+
+<audio controls autoplay muted loop>
+
+<source src="music.mp3" type="audio/mpeg">
+
+<source src="music.ogg" type="audio/ogg">
+
+Your browser does not support audio playback.
+
+</audio>
+
+<br><br>
+
+<!-- ========================================== -->
+<!-- AUDIO WITH BUTTON -->
+<!-- ========================================== -->
+
+<h2>Audio with Button Control</h2>
+
+<audio id="myAudio">
+
+<source src="sample-audio.mp3" type="audio/mpeg">
+
+</audio>
+
+<br><br>
+
+<button onclick="document.getElementById('myAudio').play()">
+Play Audio
+</button>
+
+<button onclick="document.getElementById('myAudio').pause()">
+Pause Audio
+</button>
+
+<hr>
+
+<!-- ========================================== -->
+<!-- USING DIV AND SPAN -->
+<!-- ========================================== -->
+
+<h2>Using div and span with Media</h2>
+
+<div>
+
+<p>
+<span style="color:blue;">HTML Media Tags</span>
+allow developers to embed videos and audio directly
+inside webpages.
+</p>
+
+</div>
+
+<hr>
+<iframe width="815" height="458" src="https://www.youtube.com/embed/t0Q2otsqC4I" title="Tom &amp; Jerry | Tom &amp; Jerry in Full Screen | Classic Cartoon Compilation | WB Kids" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<!--
+VIDEO TAG
+
+<video> → used to display video
+<source> → defines video file
+
+Video Attributes:
+
+controls → shows video controls
+autoplay → plays video automatically
+loop → repeats video
+muted → mutes audio
+width → sets video width
+height → sets video height
+poster → preview image before playing
+
+
+AUDIO TAG
+
+<audio> → used to play audio
+<source> → defines audio file
+
+Audio Attributes:
+
+controls → shows audio controls
+autoplay → plays automatically
+loop → repeats audio
+muted → starts muted
+preload → loads audio before playing
+-->
+
+
+</body>
+</html>
